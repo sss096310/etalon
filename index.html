@@ -103,6 +103,13 @@ figcaption{font-size:10px;left:8px;bottom:4px}.note{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grain,.hero>img,.hook div{animation:none}}
 
+.covers{padding:12vh 0 4vh}
+.cov{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;max-width:1080px;margin:7vh auto 0;padding:0 22px}
+.cov img{width:100%;height:auto;display:block}
+.cov.flip img{order:2}
+.cov h3{font-size:clamp(30px,3.2vw,46px);font-weight:400;line-height:1.2;margin:0 0 14px}
+.cov p{font-size:clamp(15px,1.3vw,18px);line-height:1.65}.cov p+p{margin-top:14px}
+@media(max-width:760px){.cov{grid-template-columns:1fr;gap:18px;text-align:center}.cov.flip img{order:0}.cov h3{font-size:25px}.covers .lead-in h2{font-size:40px}}
 .hero>img{object-position:50% 50%!important}
 .scarfbox{position:relative;width:100vw;margin:0 0 5vh calc(50% - 50vw);aspect-ratio:1672/941;overflow:hidden;background:#000}
 .scarfbox>img,.scarfbox>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -201,7 +208,22 @@ p{text-wrap:pretty}h1,h2,h3,h4,.how p,.set>p,.order,.title p{text-wrap:balance}
 <div class="grain" aria-hidden="true"></div><div class="progress"></div>
 <div class="top"><b>Жасмин</b><nav><a href="#snips">Сниппеты</a><a href="#clip">Клип</a><a href="#legend">Легенда</a><a href="#signs">Знаки</a><a href="#s1">Сценарий</a><a href="#s10">Финал</a><a href="#premiere">Премьера</a></nav></div>
 <header class="hero"><img src="media/cover_red.jpg" width="1920" height="800" alt="Красная ткань плывёт по тёмному коридору"><div class="title"><h1>Эталон</h1><p>Жасмин. Креативное сопровождение релиза: сниппеты, клип, съёмки и презентация</p><a class="go" href="animatic/">Смотреть 3D аниматик</a></div></header>
-<section id="snips" class="snips">
+<section id="covers" class="covers">
+<div class="lead-in"><h2>Обложки</h2>
+<p>Жасмин в кадре нет. Эталон здесь показывает один сильный образ: он цепляет с первого взгляда, а потом его хочется приблизить и разглядеть.</p></div>
+<article class="cov"><img src="media/cov_close.webp" width="1254" height="1254" loading="lazy" alt="Крупный план белого шёлка под тремя стеклянными колпаками на алом фоне">
+<div><h3>Под колпаками</h3>
+<p>Эталон это драгоценность, которую берегут. Настоящий эталон килограмма хранили под тремя стеклянными колпаками.</p>
+<p>Почему именно она: у нас под колпаками белый шёлк, и ему там тесно. Он заполняет стекло и рвётся вверх. Крупный план даёт фактуру ткани, блики и напряжение, поэтому обложку хочется приблизить и разглядеть.</p></div></article>
+<article class="cov flip"><img src="media/cov_rings2.webp" width="1254" height="1254" loading="lazy" alt="Жемчужные кольца света на алом фоне и белый шарф в центре">
+<div><h3>Кольца</h3>
+<p>Эталон это точка отсчёта. От неё всё расходится, как круги по воде или волна от песни.</p>
+<p>Почему именно она: в оптике эталоном называют прибор из двух зеркальных поверхностей, который даёт такие кольца света. Крупный ритм читается даже в маленьком квадрате на телефоне, а крошечный белый шарф собирает на себе весь взгляд.</p></div></article>
+<article class="cov"><img src="media/cov_form.webp" width="1254" height="1254" loading="lazy" alt="Белый шёлк стоит в форме женской фигуры, внутри бриллиантовое колье">
+<div><h3>Форма без тела</h3>
+<p>Эталон узнают по одному силуэту. Лица нет, а осанку, величие и характер видно сразу.</p>
+<p>Почему именно она: тяжёлый шёлк держит форму как платье от кутюр, а колье висит в пустоте и заставляет всмотреться. Зритель хочет узнать, кто должен стоять внутри. Это стык театра и моды, на котором строится весь релиз.</p></div></article>
+</section><section id="snips" class="snips">
 <div class="lead-in"><h2>Сниппеты</h2>
 <p>Жасмин эталон. Всегда и везде. Пять сниппетов до клипа раскрывают это по очереди: на съёмочной площадке, в жизни, на экране, в кино и на полотне.</p>
 <p>Всё вместе это ожившая модная фотосессия большого исторического масштаба. Пример по духу: показ Dior в оранжерее Версаля 2007 года, где Джон Гальяно превратил великих художников в платья.</p></div>
