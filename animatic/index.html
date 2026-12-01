@@ -11,6 +11,13 @@
 #tl .seg{position:absolute;top:8px;height:34px;border-left:1px solid #eadfce59;background:#eadfce0d;padding:3px 6px;overflow:hidden;white-space:nowrap}#tl .seg b{display:block;font-size:11px}#tl .seg i{display:block;font-style:normal;font-size:10px;color:#9d8e7d}
 #tl .cutm{position:absolute;top:44px;height:8px;width:1px;background:#d6a55c}#head{position:absolute;top:4px;bottom:3px;width:2px;background:#fff;pointer-events:none}
 body.tall #card{top:calc(114px + 56.25vw);bottom:auto;right:20px}body.tall #tl .seg i{display:none}body.tall #tl .seg b{font-size:9px}body.tall #time{display:none}
+
+body.tall #top{top:10px;left:12px;right:12px}body.tall .brand{font-size:15px}body.tall .brand span{font-size:10px}body.tall #back{font-size:10px;line-height:1.6;padding:0}body.tall #trk{font-size:10px;padding:8px 11px}
+body.tall #card{top:calc(86px + 56.25vw);left:12px;right:12px;max-width:none}body.tall #card .meta{font-size:10px;gap:9px}body.tall #card h2{font-size:18px;margin:5px 0 4px}body.tall #cMove{font-size:11px;margin-bottom:4px}body.tall #cDesc{font-size:13px}
+body.tall #bar{left:12px;right:12px;bottom:10px;gap:9px}body.tall #play{width:36px;height:36px}
+body.short #top{display:contents}body.short .brand{position:fixed;z-index:5;left:10px;top:10px;width:112px;font-size:13px}body.short .brand span{font-size:9px}body.short #back{font-size:10px}body.short #trk{position:fixed;z-index:5;right:10px;top:10px;width:112px;font-size:10px;padding:8px 4px}
+body.short #card{left:10px;bottom:52px;width:114px;text-shadow:none}body.short #card .meta{flex-direction:column;gap:0;font-size:9px}body.short #card h2{font-size:13px;line-height:1.25;margin:5px 0 0}body.short #cMove,body.short #cDesc{display:none}
+body.short #bar{left:10px;right:10px;bottom:4px;gap:8px}body.short #play{width:34px;height:34px}body.short #tl{height:40px}body.short #tl .seg{top:4px;height:24px}body.short #tl .seg b{font-size:9px}body.short #tl .seg i{display:none}body.short #tl .cutm{top:31px;height:6px}body.short #time{font-size:10px;width:62px}
 </style></head><body>
 <div id="stage"><canvas id="c"></canvas><div id="flash"></div></div>
 <div id="top" class="ui"><div class="brand">Жасмин, «Эталон»<span>3D аниматик, весь клип 3:19</span><a id="back" href="../">К презентации</a></div><button id="trk">Подложить трек</button><input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a" hidden></div>
@@ -3766,7 +3773,7 @@ const A=window.__anim,{SHOTS,SECTIONS,DUR}=A;
 const $=id=>document.getElementById(id),stage=$('stage');
 const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function fit(){const W=innerWidth,H=innerHeight,portrait=H>W;let w=W,h=W*9/16;if(h>H){h=H;w=H*16/9}
- document.body.classList.toggle('tall',portrait);stage.style.width=w+'px';stage.style.height=h+'px';stage.style.left=(W-w)/2+'px';stage.style.top=portrait?'98px':(H-h)/2+'px';A.R.setPixelRatio(Math.min(2,devicePixelRatio));A.R.setSize(w,h,false)}
+ const short=!portrait&&H<=520;if(short){w=Math.min((H-46)*16/9,W-264);h=w*9/16}document.body.classList.toggle('short',short);document.body.classList.toggle('tall',portrait);stage.style.width=w+'px';stage.style.height=h+'px';stage.style.left=(W-w)/2+'px';stage.style.top=portrait?'76px':short?(H-46-h)/2+'px':(H-h)/2+'px';A.R.setPixelRatio(Math.min(2,devicePixelRatio));A.R.setSize(w,h,false)}
 if(!window.__RENDER){addEventListener('resize',fit);fit()}
 const tl=$('tl');
 SECTIONS.forEach(s=>{const d=document.createElement('div');d.className='seg';d.style.left=s.t0/DUR*100+'%';d.style.width=(s.t1-s.t0)/DUR*100+'%';d.innerHTML='<b>'+s.stage+'</b><i>'+s.part+'</i>';tl.appendChild(d)});
