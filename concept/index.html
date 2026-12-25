@@ -10,12 +10,12 @@ img{display:block}
 .band{background:var(--red);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font:700 clamp(22px,3vw,40px)/1 Osw,Impact,sans-serif;text-transform:uppercase}
 .band div{display:inline-block;padding-left:100%;animation:run 26s linear infinite}
 @keyframes run{to{transform:translateX(-100%)}}
-.say{display:grid;grid-template-columns:1.15fr 1fr;gap:6vw;max-width:1240px;margin:0 auto;padding:14vh 24px 8vh}
-.say h2{margin:0;font:700 clamp(40px,6vw,92px)/.98 Osw,Impact,sans-serif;text-transform:uppercase}
+.say{max-width:1240px;margin:0 auto;padding:9vh 24px 5vh}
+.say h2{margin:0 0 28px;max-width:16em;font:700 clamp(34px,5vw,72px)/1 Osw,Impact,sans-serif;text-transform:uppercase}
 .say p{margin:0 0 1em;max-width:34em}
-.where{max-width:1240px;margin:0 auto;padding:0 24px 10vh;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
 .where div{border-top:3px solid var(--paper);padding-top:16px}
-.where h3{margin:0 0 8px;font:700 clamp(26px,3vw,40px)/1.05 Osw,Impact,sans-serif;text-transform:uppercase}
+.where h3{margin:0 0 6px;font:700 clamp(22px,2.4vw,32px)/1.05 Osw,Impact,sans-serif;text-transform:uppercase}
 .where p{margin:0;max-width:30em}
 .hooks{list-style:none;margin:0;padding:0;max-width:1240px;margin:0 auto 12vh;padding:0 24px}
 .hooks li{border-bottom:1px solid #ffffff33;padding:.22em 0;font:700 clamp(30px,5.4vw,84px)/1.05 Osw,Impact,sans-serif;text-transform:uppercase;transition:color .2s,padding-left .2s}
@@ -29,19 +29,17 @@ img{display:block}
 .out h2{margin:0;max-width:11em;font:700 clamp(44px,9vw,150px)/.94 Osw,Impact,sans-serif;text-transform:uppercase}
 .out h2 b{color:var(--red);font-weight:700}
 footer{padding:0 24px 30px;font:600 15px Man,sans-serif;display:flex;justify-content:space-between;color:#ffffff99}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure:nth-child(n+2){display:none}.say,.where{grid-template-columns:1fr}.say{gap:24px;padding-top:9vh}.grid{grid-auto-rows:44vw}.s4,.s3,.s5{grid-column:span 6}.grid .wide{aspect-ratio:1100/228}}
+
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.tags li{border:1px solid #ffffff55;border-radius:99px;padding:6px 16px;font:600 15px Man,sans-serif}
+.mas{max-width:1240px;margin:0 auto;padding:0 24px;columns:3;column-gap:8px}.mas figure{margin:0 0 8px;break-inside:avoid;background:#111}.mas img{width:100%;height:auto}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure:nth-child(n+2){display:none}.say,.where{grid-template-columns:1fr}.say{gap:24px;padding-top:9vh}.mas{columns:2;padding:0 8px}.s4,.s3,.s5{grid-column:span 6}.grid .wide{aspect-ratio:1100/228}}
 @media(prefers-reduced-motion:reduce){.band div{animation:none;padding-left:24px}}
 </style></head><body>
 <div class="top"><span>Жасмин</span><span>Концепция</span></div>
 <header class="hero"><figure class=""><img src="../media/hook1.webp" loading="lazy" alt="Силуэт танцовщицы у окна"></figure><figure class=""><img src="../media/hook3.webp" loading="lazy" alt="Танцор на циклораме сверху"></figure><figure class=""><img src="../media/hook7.webp" loading="lazy" alt="Крупные планы и блёстки в ритм"></figure><h1>Эталон</h1></header>
 <div class="band" aria-hidden="true"><div>Свет и ветер, склейки под бит, тачка и танец. Свет и ветер, склейки под бит, тачка и танец. Свет и ветер, склейки под бит, тачка и танец.</div></div>
-<section class="say"><h2>Пять сниппетов. Каждый держится на картинке, которую хочется переслать.</h2><div><p>Свет, движение, склейка, и зритель уже внутри.</p><p>Монтируем под бит, оператор ведёт камеру вместе с героиней. Зовём сильного танцора, который отдаёт камере своё движение.</p></div></section>
-<section class="where"><div><h3>Подземная парковка Суперметалла</h3><p>Закрытая, арендуем целиком. Бетон, колонны, длинные проезды, жёсткий свет ламп и фар.</p></div><div><h3>Фотостудия рядом</h3><p>Большая циклорама и бетонный пол для чистых кадров на белом и на тёмном.</p></div></section>
-<ul class="hooks"><li>Ретро тачка с фарами в темноте</li><li>Ветер в волосах на скорости</li><li>Свет сквозь решётки и силуэты</li><li>Резкие склейки разных кадров под бит</li><li>Крупные планы глаз и губ</li><li>Графика поверх картинки</li><li>Сильный танцор в кадре</li></ul>
-<section class="refs"><h2>Референсы по свету и ритму</h2><div class="grid">
-<figure class="wide"><img src="../media/hook5.webp" loading="lazy" alt="Широкий кадр: красный силуэт в потоке"></figure>
-<figure class="s4"><img src="../media/hook1.webp" loading="lazy" alt="Силуэт танцовщицы у окна"></figure><figure class="s4"><img src="../media/hook7.webp" loading="lazy" alt="Крупные планы и блёстки в ритм"></figure><figure class="s4"><img src="../media/hook3.webp" loading="lazy" alt="Танцор на циклораме сверху"></figure>
-<figure class="s3"><img src="../media/hook2.webp" loading="lazy" alt="Силуэт в очках на белом"></figure><figure class="s5"><img src="../media/hook4.webp" loading="lazy" alt="Силуэты и камера наблюдения"></figure><figure class="s4"><img src="../media/hook6.webp" loading="lazy" alt="Танец на ночной улице"></figure>
-</div></section>
+<section class="say"><h2>Пять сниппетов, которые хочется переслать.</h2><div class="where"><div><h3>Подземная парковка Суперметалла</h3><p>Бетон, колонны, жёсткий свет ламп и фар.</p></div><div><h3>Фотостудия рядом</h3><p>Циклорама и бетонный пол.</p></div></div><ul class="tags"><li>Ретро тачка</li><li>Ветер в волосах</li><li>Свет сквозь решётки</li><li>Склейки под бит</li><li>Крупные планы</li><li>Графика</li><li>Сильный танцор</li></ul></section>
+<section class="refs"><div class="mas"><figure><img src="../media/ref1.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook1.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref2.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref5.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook7.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref7.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref4.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook3.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref8.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref6.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook2.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref10.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook4.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref9.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref11.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook5.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref3.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref12.webp" loading="lazy" alt=""></figure><figure><img src="../media/hook6.webp" loading="lazy" alt=""></figure><figure><img src="../media/ref13.webp" loading="lazy" alt=""></figure></div></section>
+
 <section class="out"><h2>Давайте покажем, что такое эталон<b>?</b></h2></section>
 <footer><strong>Эталон</strong><span>Жасмин</span></footer></body></html>
